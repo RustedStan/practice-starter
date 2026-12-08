@@ -1,0 +1,7 @@
+Project ideas (practice file)
+- A simple to-do list
+- A recipe page
+- A tiny photo gallery
+- A simple budget tracker
+
+- A weather checker
